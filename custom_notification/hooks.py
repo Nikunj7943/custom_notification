@@ -6,6 +6,10 @@ app_email = "nikunj7943@gmail.com"
 app_license = "mit"
 
 # Apps
+
+app_include_js = [
+    "/assets/custom_notification/js/notification_badge.js"
+]
 # ------------------
 
 # required_apps = []
